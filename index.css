@@ -238,6 +238,99 @@ section h2 {
   background: #eee;
 }
 
+
+/* ========== Recent Publications Section ========== */
+.latest-list {
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+}
+
+.latest-entry {
+  display: flex;
+  align-items: flex-start;
+  gap: 16px;
+  padding: 14px 16px;
+  background: #fff;
+  border-left: 3px solid #003f87;
+  border-radius: 4px;
+  box-shadow: 0 1px 3px rgba(0,0,0,0.04);
+  transition: box-shadow 0.2s ease, transform 0.2s ease;
+}
+
+.latest-entry:hover {
+  box-shadow: 0 3px 8px rgba(0,0,0,0.08);
+  transform: translateY(-1px);
+}
+
+.latest-year {
+  flex-shrink: 0;
+  background-color: #003f87;
+  color: #fff;
+  font-weight: bold;
+  font-size: 0.8em;
+  padding: 4px 8px;
+  border-radius: 4px;
+  min-width: 42px;
+  text-align: center;
+  margin-top: 2px;
+  white-space: nowrap;
+  letter-spacing: 0.02em;
+}
+
+.latest-details {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.latest-details h4 {
+  margin: 0;
+  font-size: 1em;
+  line-height: 1.35;
+  color: #333;
+}
+
+.latest-details h4 a {
+  color: #003f87;
+  text-decoration: none;
+}
+
+.latest-details h4 a:hover {
+  text-decoration: underline;
+}
+
+.latest-authors {
+  font-size: 0.88em;
+  color: #444;
+  margin: 0;
+}
+
+.latest-venue {
+  font-size: 0.85em;
+  color: #666;
+  margin: 0;
+}
+
+.latest-note {
+  text-align: center;
+  font-style: italic;
+  color: #666;
+  margin-top: 20px;
+  font-size: 0.9em;
+}
+
+.latest-note a {
+  color: #003f87;
+  text-decoration: none;
+}
+
+.latest-note a:hover {
+  text-decoration: underline;
+}
+
+
 /* ========== Publications Section Styling ========== */
 .cv-content {
   max-width: 70%;
@@ -656,6 +749,16 @@ section h2 {
     width: 60px;
     height: 60px;
   }
+
+  /* Recent Publications entries tighten on tablet/phone */
+  .latest-entry {
+    gap: 12px;
+    padding: 12px;
+  }
+
+  .latest-details h4 {
+    font-size: 0.95em;
+  }
 }
 
 /* Small phones */
@@ -704,5 +807,18 @@ section h2 {
   .mobile-links a {
     font-size: 0.8em;
     padding: 5px 8px;
+  }
+
+  .latest-year {
+    font-size: 0.75em;
+    min-width: 36px;
+  }
+
+  .latest-details h4 {
+    font-size: 3.6vw;
+  }
+
+  .latest-authors, .latest-venue {
+    font-size: 3vw;
   }
 }
